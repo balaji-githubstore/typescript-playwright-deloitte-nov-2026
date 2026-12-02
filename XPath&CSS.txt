@@ -1,0 +1,30 @@
+XPath 
+
+Absolute XPath (not recommended) - /html/body/div[1]/div/div/section[1]/div/div/div[2]/div/form/fieldset/div[1]/div/input
+
+Relative XPath 
+//tagname[@attribute='']
+//tagname[text()='']
+
+Contains
+//tagname[contains(@attribute,'')]
+//tagname[contains(text(),'')]
+
+
+Example: verify in chrome - ctrl+f
+//input[@id='Form_getForm_FullName']
+//input[@id='Form_getForm_action_submitForm']
+//button[@id='CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll']
+//button[text()='Allow all']
+//p[@id='Form_getForm_error']
+
+//h3[contains(text(),'Few Details')]
+
+
+
+
+
+ele-->{
+
+<input type="text" name="FullName" class="text" id="Form_getForm_FullName" tabindex="1" placeholder="Full Name*">
+}
