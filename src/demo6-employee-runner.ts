@@ -21,3 +21,7 @@ emp3.displayEmployeeDetail();
 
 let name:string=Employee.getAuthorName();
 console.log(name);
+
+
+let emp4:Employee1=Employee.getEmployeeInstance();
+emp4.displayEmployeeDetail();

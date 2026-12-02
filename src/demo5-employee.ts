@@ -18,4 +18,23 @@ export class Employee {
     public static getAuthorName(): string {
         return "Balaji Dinakaran";
     }
+
+    public static getEmployeeInstance(): Employee {
+        const emp = new Employee();
+        emp.empId=0;
+        return emp;
+    }
+}
+
+
+
+export class Student{
+    public id?:number;
+    public name?:string;
+    public percentage?:number;
+
+    public static getStudentInstance():Student{
+       const s=new Student();
+       return s;
+    }
 }
