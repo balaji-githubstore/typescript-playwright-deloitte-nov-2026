@@ -1,13 +1,14 @@
-import { chromium } from "playwright";
+import { chromium, type Browser, type BrowserContext, type Page } from "playwright";
+
 
 //Browser instance
-const browser=await chromium.launch({channel:"chrome",headless:false});
+const browser:Browser=await chromium.launch({channel:"chrome",headless:false});
 
 //Browser Context
-const context=await browser.newContext();
+const context:BrowserContext=await browser.newContext();
 
 //page - refers to tab
-const page=await context.newPage();
+const page:Page=await context.newPage();
 
 await page.goto("https://orangehrm.com/book-a-free-demo");
 
