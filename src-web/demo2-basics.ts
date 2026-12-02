@@ -33,7 +33,5 @@ console.log(actualError);
 const actualHeader:string=await page.locator("xpath=//h3[contains(text(),'Few Details')]").innerText();
 console.log(actualHeader);
 
-
 await page.waitForTimeout(5000);
 await browser.close();
-
