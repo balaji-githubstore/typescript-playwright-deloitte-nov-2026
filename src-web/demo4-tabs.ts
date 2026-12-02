@@ -9,8 +9,10 @@ await page.goto("https://opensource-demo.orangehrmlive.com/");
 
 //run popup event without await to track any new page (new tab)
 const popupPromise=page.waitForEvent("popup");
+
 //click on element that opens a new tab
 await page.locator("xpath=//a[text()='OrangeHRM, Inc']").click();
+
 //await to get the new page (new tab)
 const page2=await popupPromise
 
