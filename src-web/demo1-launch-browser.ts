@@ -1,8 +1,8 @@
-import { chromium, type Browser, type BrowserContext, type Page } from "playwright";
+import { chromium, firefox, type Browser, type BrowserContext, type Page } from "playwright";
 
 
 //Browser instance
-const browser:Browser=await chromium.launch({channel:"chrome",headless:false});
+const browser:Browser=await firefox.launch({channel:"firefox",headless:false});
 
 //Browser Context
 const context:BrowserContext=await browser.newContext();

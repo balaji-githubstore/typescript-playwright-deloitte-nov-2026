@@ -10,6 +10,11 @@ Contains
 //tagname[contains(@attribute,'')]
 //tagname[contains(text(),'')]
 
+Grouping of XPath - starts at 1
+(//a[text()='Book a Free Demo'])[1]
+
+
+
 
 Example: verify in chrome - ctrl+f
 //input[@id='Form_getForm_FullName']
@@ -17,8 +22,22 @@ Example: verify in chrome - ctrl+f
 //button[@id='CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll']
 //button[text()='Allow all']
 //p[@id='Form_getForm_error']
-
 //h3[contains(text(),'Few Details')]
+//a[text()='Login']
+//img[@alt='hide-password']
+//img[contains(@src,'hide-password.svg')]
+//div[contains(text(),'not able to connect')]
+
+
+
+
+
+
+
+
+
+
+
 
 
 
