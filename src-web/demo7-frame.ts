@@ -25,6 +25,10 @@ console.log(actualValue);
 // notes - new car 
 // submit 
 //get the json details and print it in console
+
+// const pageSource=await page.content();
+// console.log(pageSource.includes("successful"));
+
 await page.waitForTimeout(5000);
 await browser.close();
 
