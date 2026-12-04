@@ -23,5 +23,7 @@ let name:string=Employee.getAuthorName();
 console.log(name);
 
 
-let emp4:Employee1=Employee.getEmployeeInstance();
+let emp4:Employee=Employee.getEmployeeInstance();
 emp4.displayEmployeeDetail();
+
+Employee.printEmployeeDetail(emp4);

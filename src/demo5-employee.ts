@@ -24,6 +24,11 @@ export class Employee {
         emp.empId=0;
         return emp;
     }
+
+    public static printEmployeeDetail(emp:Employee):void{
+        console.log(emp.empId);
+        console.log(emp.empName);
+    }
 }
 
 

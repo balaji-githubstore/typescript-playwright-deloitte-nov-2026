@@ -5,6 +5,9 @@ const browser=await chromium.launch({headless:false});
 const context=await browser.newContext();
 const page=await context.newPage();
 
+// default test timeout = 30s
+// page.setDefaultTimeout(50000);
+
 await page.goto("https://orangehrm.com/book-a-free-demo");
 
 //button[text()='Allow all']

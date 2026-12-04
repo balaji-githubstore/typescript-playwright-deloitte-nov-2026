@@ -13,8 +13,7 @@ const filechooserPromise=page.waitForEvent("filechooser");
 await page.locator("xpath=//span[text()='Select PDF file']").click();
 const filechooser=await filechooserPromise;
 
-await filechooser.setFiles("D:\\Mine\\Demo.pdf");
-
+await filechooser.setFiles("files/data.json");
 
 await page.waitForTimeout(5000);
 await browser.close();
