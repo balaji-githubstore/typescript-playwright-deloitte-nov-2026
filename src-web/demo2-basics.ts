@@ -13,7 +13,9 @@ await page.goto("https://orangehrm.com/book-a-free-demo");
 //button[text()='Allow all']
 await page.locator("xpath=//button[@id='CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll']").click();
 
-await page.locator("xpath=//input[@id='Form_getForm_FullName']").fill("John wick");
+// await page.locator("xpath=//input[@id='Form_getForm_FullName']").fill("John wick");
+
+await page.locator("css=input[id='Form_getForm_FullName']").fill("John wick");
 await page.locator("xpath=//input[@id='Form_getForm_Email']").fill("john@gmail.com");
 await page.locator("xpath=//input[@id='Form_getForm_Contact']").fill("8778");
 //select country as Algeria
